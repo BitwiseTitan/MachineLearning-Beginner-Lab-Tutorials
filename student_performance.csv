@@ -1,0 +1,7 @@
+ID,Study,Attendance,Result
+1,High,Good,Pass
+2,High,Poor,Pass
+3,Low,Good,Pass
+4,Low,Poor,Fail
+5,High,Good,Pass
+6,Low,Poor,Fail
